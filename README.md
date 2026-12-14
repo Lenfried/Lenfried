@@ -1,10 +1,10 @@
-Hello! I'm Zihao Chen (`Lenfried`), a full-stack web developer and machine learning researcher in New York!
+Hello! I'm Zihao , a full-stack web developer and machine learning researcher in New York!
 
 💻 Full-Stack Developer @ York College & Web Development Fellow @ CUNY Tech Prep
 
 ⚙️ Automation Workflow Developer @ Research Foundation of CUNY (NYSED STEP/CSTEP)
 
-🔬 Undergraduate Researcher (NSF CISE / S-STEM) — First author accepted to IEEE ISCMI 2026
+🔬 Researcher (NSF CISE / S-STEM) — First author accepted to IEEE ISCMI 2026
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chenzhcs@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/chenzihao/)
@@ -16,7 +16,7 @@ Hello! I'm Zihao Chen (`Lenfried`), a full-stack web developer and machine learn
 |---|---|---|---|
 | Full Stack & Geo | **SafeWatch** | Live NYC safety map with real-time 311 & weather feeds, AI summaries, voice reporting, and nearby push alerts | [SafeWatch-CTP/team3-safewatch](https://github.com/SafeWatch-CTP/team3-safewatch) |
 | CMS & Intake Pipeline | **c-step-intake** | Plone 6 / Volto add-on providing application intake, eligibility checks, and PostgreSQL handoff for York College's STEP & CSTEP programs | [Lenfried/c-step-intake](https://github.com/Lenfried/c-step-intake) |
-| NLP / Machine Learning | **edh-sbm** | Symmetric Best-Match semantic similarity metric & genetic algorithm research (IEEE ISCMI 2026) | [Lenfried/edh-sbm](https://github.com/Lenfried/edh-sbm) |
+| NLP / Machine Learning | **edh-sbm** | Symmetric Best-Match semantic similarity metric (IEEE ISCMI 2026) | [Lenfried/edh-sbm](https://github.com/Lenfried/edh-sbm) |
 
 ## Languages
 
