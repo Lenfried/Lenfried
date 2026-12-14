@@ -6,6 +6,8 @@ Automation Workflow Developer @ Research Foundation of CUNY (NYSED STEP/CSTEP)
 
 Researcher (NSF CISE / S-STEM) — First author accepted to IEEE ISCMI 2026
 
+Speaker at CUNY IT Conference 2026, CUNY UGRC 2026
+
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chenzhcs@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/chenzihao/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/Lenfried/portfolio)
