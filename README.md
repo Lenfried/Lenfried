@@ -1,12 +1,14 @@
-Hello! I'm Zihao , a full-stack web developer and machine learning researcher in New York!
+Hello! I'm Zihao, a full-stack web developer and machine learning researcher in New York!
 
 Full-Stack Developer @ York College & Web Development Fellow @ CUNY Tech Prep
 
 Automation Workflow Developer @ Research Foundation of CUNY (NYSED STEP/CSTEP)
 
-Researcher (NSF CISE / S-STEM) — First author accepted to IEEE ISCMI 2026
+Researcher (NSF CISE / S-STEM) - First author accepted to IEEE ISCMI 2026
 
-Speaker at CUNY IT Conference 2026, CUNY UGRC 2026
+Speaker @ CUNY IT Conference 2026, CUNY UGRC 2026
+
+Currently working on CompTIA Security+ certification
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chenzhcs@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/chenzihao/)
